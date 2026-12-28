@@ -39,7 +39,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="m.427 1.927 1.215 1.215a8.002 8.002 0 1 1-1.6 5.685.75.75 0 1 1 1.493-.154 6.5 6.5 0 1 0 1.18-4.458l1.358 1.358A.25.25 0 0 1 3.896 6H.25A.25.25 0 0 1 0 5.75V2.104a.25.25 0 0 1 .427-.177ZM7.75 4a.75.75 0 0 1 .75.75v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5A.75.75 0 0 1 7.75 4Z"/>
                             </svg>
-                            7.98k hours played
+                            8k hours played
                         </div>
                     </section>
                 </div>
@@ -143,7 +143,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/>
                                         </svg>
-                                        12 hours played
+                                        26 hours played
                                     </div>
                                 </div>
                                 <div class="infos">
@@ -160,32 +160,32 @@
                                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                                 <path d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
                                             </svg>
-                                            7 / 171 achievements unlocked
+                                            12 / 171 achievements unlocked
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAwUCBAYH/8QALBAAAgIBAwIEBAcAAAAAAAAAAQIDBBEABSESMQYTQVEUIiOBJDNhcXKx0f/EABcBAAMBAAAAAAAAAAAAAAAAAAABBAL/xAAcEQACAwEAAwAAAAAAAAAAAAABAgADESESIjH/2gAMAwEAAhEDEQA/AOSeI97vbtfklsydDRgwqsJZFwrHGRnvz30trW7TZAkmUjj81v8AdQs9LW7A6uPNfv8AyOm+xpVhxLLb2wvIMGK1DJJ04P6DGdVdYyTFrQYIOnb/ABdcblPcFYuBJ5crdXT6451a2ffLe1bmtilJK0cjGEfEkuCpYZ9cdXbTDe9u22xsq7hHYoxTCVosVo5ESbC5wqsOGB7kcc++s5HJ9WtCzExrKpVC3AJYZP30zqmZHhap5ALUmsS3ZK8bSCAvJIQvYdZGmtLcrkG0I0O5yxzJL5aV1x8sfTnq7e/HfUrA3jw5PcqqHkW0pkBgDOF6mPPbhsDB/fSiGOcsq+TYJPzH6TZ/rQNUx+tijcyafxHvdm9XhEW4O0FiBDNV4AicHDDt2JAbj31mGw1qHgcSL6D3GjzV7AjVlhsEjkfSf7+mjbNtNzc9xSKJPIK4lLTqyABSMjOO+htYwUJUnPk//9k=" alt="" />
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABAUDAgf/xAAwEAACAgECAwQIBwAAAAAAAAABAgMEEQAFITFBEhNRUgYUIiMyQmHRJCVEcYGRwf/EABYBAQEBAAAAAAAAAAAAAAAAAAEABP/EABoRAAIDAQEAAAAAAAAAAAAAAAECABESIUH/2gAMAwEAAhEDEQA/APJN+367u+7SyWpDGYwYVSu7IuFY4zx4njz0GCecsezLZXw9+/311FXhsbn+IdkgSZ2mZQMhA5yR9dO3OvXrzr6iRLQkJaGfmZADxB8COWOHj11qNnsxrhaQCYGafsjt2Lec8vWH++k7T6QW9o3eOWpK0jOBC62HaQYZhyGef11ptdSG5YMdgBKnxzzYx3K8i+f866PuVSnV3cii7z1JJEaGR8ZZe0OP9509HZNhrQiSWl7NmZcsD3j4PQ+2dWfR2GSRpa8sZbb395KScCHHzgnkw6eblou67Xb2y68FqJpS+ZQYlaRcMxx04HTrG7F9tr7ZSp2a9NAHkURMWlfzMccR4DpqUUewZtqMexG+RGGCGnVH5cezKJR+pPmY+I4+z8v78dQLExkswopyBKucchlhq/T3Mx7XNt96ncs0ZQXVO7cNFJj4lOP4I6jU7aNst7neWvXj7kriQmZGjXAYZ6c9LCzyCthTrz2f/9k=" alt="" />
                                         <div>
                                             <div class="name">
-                                                <div>Money Money Money</div>
-                                                <div class="unlocked">26 Dec 2026</div>
+                                                <div>Rock 'n' Roll</div>
+                                                <div class="unlocked">27 Dec 2026</div>
                                             </div>
-                                            <div class="description">Collect 10000 Credits</div>
+                                            <div class="description">Mine these ores</div>
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABgcCBAUB/8QAKxAAAQQBAwIFAwUAAAAAAAAAAQIDBBEFACExBhIUIjJBURMVYSRCgpHx/8QAGAEAAgMAAAAAAAAAAAAAAAAAAQQAAgP/xAAeEQEAAgEFAQEAAAAAAAAAAAABAAIRAwQSEyEiMf/aAAwDAQACEQMRAD8AT3UnUE/LZJx+Q59MotkIYUpCaSo1YvnfnVvpzDZLLRnZIyHhGUX5nX1C65POw/J1hBnxOVUwnzFyQpISTV2s7Xok6zyCWIMeC2yyWZDRNKNlAS6e0j49x/emVy5YrxKlaUJLO4DNYmCJb0tT8a02tqQs0FcEi+D86z+n+op2LyqHo7pcU5TKkvqUsUpQuhfP50RNoi5KLkZOLcluRZEdMb9YsH6a0izQskgJqieNBEYJTMjpKdy63sefUNHKOSAC9WtjMrSNpL5Fkh1e/wDI6OsDiWc9EgSTKeU5Aa7j6FntBooKT+3u4u7BO2u4jERsJJkfeYiJT61qdStI70pSb7QLHN8/Gi3FScT4hpYVHYbBCwkN9qyfZS6+P9+NaadPr2LbjcHX8SPU0TCdL9MlLLKY8hxdsoTusqsFXq5A2522GlE84JGTQ4AUhT6VeZXcd1Dk++nDPy0WSpUhTKHlALDZkNk9iUmqAr3sk6EsvhWcvlGjiG4sZbbgWQAUJWgUb45BsamocnyU2ljSo9j6/rP/2Q==" alt="" />
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABwUEAwb/xAAoEAACAQMEAgEEAwEAAAAAAAABAgMEBREABhIhEzFRFCJBQjJxkWH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQQF/8QAHBEAAgIDAQEAAAAAAAAAAAAAAgMAARIhIgQR/9oADAMBAAIRAxEAPwAf3Jfq+7XSSaok4umYQkBZFwrHHWfffvVGw7Zv1yYcWqKcCfwyc5GBQAZL9kZH461x2fbILpuWeKq+nkgEknOKVirMvI9pj2QQP90gV+66S1Ksihnp/J4VkCl1Yj9VHWcfOdbwGi6K5ynuJfxSR3PGXbbG4bfBG8hq5WkmaNI4pGc8QMhiQcDI/Gpe39w19quySwSl3kIgdZ2ZxgsM4GffXvTBJc4Jw9Pd6d4oXZUd+JCgsMYbs8c5950W7ztUFp3VFDTR0scDSx8IoXJZRyGOYPYJ0McehuTzvt31TR3MO07pHatxSSzPAkPkcvJLGWKjJ/iR2CdJF22ql/tcUayCOAnzRAZ+wn8r8A59dj+tFN4s1da7lJFNE0rPmYPAGcAFjjvHvVez7pvlCDEn1c3OVZHd43Z+I/UZBAB+caAeNWJ1K9NsumpLcVLFtlLTa3glqnmQuJJeQJMhGMcyeyAAMKMD+9Fu+7tFeN0Qy0708tOJI/HLHHxYqSPtf5IOf91pvG6r9cEA4VcSrUeeIojgxjGAmQOwP+6hWOzV1zuqRRp4TGRMzTqyDAYZ7x70YWXI1J50Wqyc4tz/2Q==" alt="" />
                                         <div>
                                             <div class="name">
-                                                <div>You Can't See Me</div>
-                                                <div class="unlocked">26 Dec 2026</div>
+                                                <div>Saw It Coming</div>
+                                                <div class="unlocked">27 Dec 2026</div>
                                             </div>
-                                            <div class="description">Wear Ghillie Armor in the Forest</div>
+                                            <div class="description">Use a Chainsaw on a Tree</div>
                                         </div>
                                     </div>
                                     <div class="achievement">
                                         <div>
-                                            <div class="description ellipsis">+5 others...</div>
+                                            <div class="description ellipsis">+10 others...</div>
                                         </div>
                                     </div>
                                 </div>
