@@ -39,7 +39,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="m.427 1.927 1.215 1.215a8.002 8.002 0 1 1-1.6 5.685.75.75 0 1 1 1.493-.154 6.5 6.5 0 1 0 1.18-4.458l1.358 1.358A.25.25 0 0 1 3.896 6H.25A.25.25 0 0 1 0 5.75V2.104a.25.25 0 0 1 .427-.177ZM7.75 4a.75.75 0 0 1 .75.75v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5A.75.75 0 0 1 7.75 4Z"/>
                             </svg>
-                            8k hours played
+                            8.01k hours played
                         </div>
                     </section>
                 </div>
@@ -143,7 +143,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/>
                                         </svg>
-                                        35 hours played
+                                        46 hours played
                                     </div>
                                 </div>
                                 <div class="infos">
@@ -160,32 +160,32 @@
                                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                                 <path d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
                                             </svg>
-                                            15 / 171 achievements unlocked
+                                            19 / 171 achievements unlocked
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABgcFAgT/xAAmEAACAQMEAgMBAAMAAAAAAAABAgMEBREABhIhMUEiUWETFLHB/8QAGAEAAgMAAAAAAAAAAAAAAAAAAwQBAgX/xAAfEQACAgICAwEAAAAAAAAAAAABAgADESESQQQiMXH/2gAMAwEAAhEDEQA/ABNxtN53PSm7iuhVwrRJTRc0yEdgATnGT96BiorYppIpHqYpEJVlaRgQR6Pem22t40lCrW25RukMc0mJlHLoux7Hn361t7k23QX6VZaWqggrgAeZYFZE9ch/3T5QOMqdzIrvahuFq+vRk/hprzUU8c0a10kT8uLrIxX4+e89Y/dd2DcVda7pHPTSl2kxCyzMzjizDOBnz+6YTV67a2/JbLjbY8nBi/nIxScnqTkfKkDvr7GNTyMx/wCfDwjCIZkIXlnA5DrPvQzlTHBxtU5Gogstnt1bSV9RVO61CtOBlgVABPzC+etIdj3tJ4o6eeQSywHjyY4Lx+mAJ840FvFmr7VcpI5Y2kaQGUPAGYcWJ6Jx5+xryRwTllUU9Qfz+LZ/1qVYofkG9SXptvyXmpgs1fbJKWpaOpTPIRsoDfE8fjj2PGRqdbt2dFbyK+2VQko45U5RuQWXLAdEefPvvR+01Nxs9WlXRQ1AlClRyhcjB/Md63aW637cQa1PDTQRkiZ5JYmjOFcN0fvV2YPoiLLQ/jnKPruf/9k=" alt="" />
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABQYHBAD/xAAvEAACAQMDAgMFCQAAAAAAAAABAgMEBREABhIhMQcTIhQVUWHRIzJBQlJxoaLB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAEFAv/EABsRAAMBAQEBAQAAAAAAAAAAAAECAwARITES/9oADAMBAAIRAxEAPwCUXG53Pc+444mlEcrt7MqwsyKArN1IB7/E6Lw7KvRPpuIUk8R9pIM/zrD4fwLPvCclwDGJnHJc/mx/uqczOlRToJUYs5IRRksAD2GeuNUFT9KWP3R7XMaLNOAcyUmxL3JFye7BTyK8TJJ9floFS3S5bY3NLAJvNmRxTP5rM6kFl6gE98djqr3mqW22mesq45pIRMD5cMJLnOFyBnp1zqWb0lhqdx2+siidFq4oJeMi8WHrx6h164XSdQoBH3EKtZmV/V93eHTCPdVW+fuxykk9APWNM3iBBdWprVc7TEXNLI0pkiAZk6AA4/T30lmnuO2LxUiSmFS1RGxzGGZQrPkdcd+mi8W9rn7JDR+6w0MY7cJMsPgcD56FYBSrZ0kz1WycIz34d0lyWxz1t4nqjWVk3PhP04oOgIH4Z+mkfxWbzN50nYYjiH9zrcniBeYogvuvmM5BYSnA+H7aBVBue8NxxStTR0kkSKx5h1XirZ7kd+um7AqFGxGLzs1qcA93/9k=" alt="" />
                                         <div>
                                             <div class="name">
-                                                <div>Medic!</div>
-                                                <div class="unlocked">28 Dec 2026</div>
+                                                <div>Cock-a-Doodle-Doom</div>
+                                                <div class="unlocked">29 Dec 2026</div>
                                             </div>
-                                            <div class="description">Revive a downed prospector</div>
+                                            <div class="description">Bring Down a Chicken From the Workshop</div>
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAABQYHBP/EAC0QAAIBAwIEBAUFAAAAAAAAAAECAwQFEQAhBhITMRRBUWEHIpGh0RYjM0KB/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQQCA//EAB4RAAIDAQACAwAAAAAAAAAAAAERAAIDIQQiEhMx/9oADAMBAAIRAxEAPwCP8SX+vu1yknqJOmUzCEgZkXCscZGe+/fQunq6tn5UlqcnYAStk/fRFLP4yjrKtZ1WRaiUJEw3kC5J5ff8aM8DQ0VfVUqx09TTXGkYSpVQKZI3wcjqL5emR31UAbWkhtTLNgcEXPGVZADVNTknGOs350WtV5ulgvg5i4nJEDx1LM4AZhuBnvtsdauOrNTWq5LPSSftVEpkSLH8WMHGfMZJx7Y0Berkq7hStUt1HEiDmPc5fO5/3SXUxHw2zYHDMUssqTzLHI+BLJsDsMkg/UafaG3XtOHLPPwueaNz1ZhGw5zLn+2dio7e3npPvNlrrZcZIaiJpWfMoaEM45Sxxvjvolwfeq2xXOMiKreicjrwrE3zD1G3ceumnqVac9h9mYtmiuo/hj58T7cn6UgrZoESuSWMOUzhSwPMPcZ1OrxZ5bbV0ZkdHV5I88p3RvlPKw8jv9tV/iPwnEXC0sFNWDE6ho2kVhhgcgEEbb7HUjt1putzvHhZOaOSJ+s5qOYLlSoO+NzgD6a3tX25JfA1WRFik5//2Q==" alt="" />
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABQYHAwT/xAAsEAACAgIBAwMCBQUAAAAAAAABAgMEBREABhIxEyFBBxQiMlGBkSNhcaHB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIEAP/EAB4RAQACAgIDAQAAAAAAAAAAAAECAwARITESYcFx/9oADAMBAAIRAxEAPwCP9SZ+/lslJPYk9MpuEJAzIulY62N+ffzwbUs3ZpligksmRz2oqysSxPgeeZTIZr80cYZ3aZwqgbJPcfYcpPT+Bm6XxMuVWqt3LqAViB2I1+da8nXkj/A5XGLN3kVlldEADl6MToJJ6uWSvnJr8EccnbOglbuX+TzbC5+7icstinJLJFK3oD7oswKll3867vHHu/hm636eXI2qi4/J9xEJBOpEHgNv3APvo/8ADyZulirer0bayIYJ1/pOfyksN/zwyGLsxa7IXxYyOTsziErw35jC7BzI6kj9Cx3ypfUHJ38XQoim7V3ss25F/MFUD2H6eeIN/GXMPkzBerNaiZzZ7YdkMCToFu3Y/uOFXz1WwUSfpj1gvgPJOxHGg+IjxiWxLZQmGw/Prjh9Ls1fyb3ad2d5/SVJUkf3YDu0QT8jk4zssk/UkqyMSI7jKoPwPV3r/fD8ebq1/wAVfpYxk+xKSzqT+44Iq42xnM+TSqfYjYnKzFu0aYb0SN/seabsI94K4ldk7E0J6+Of/9k=" alt="" />
                                         <div>
                                             <div class="name">
-                                                <div>No Sweat</div>
-                                                <div class="unlocked">28 Dec 2026</div>
+                                                <div>Habitat Acquired</div>
+                                                <div class="unlocked">29 Dec 2026</div>
                                             </div>
-                                            <div class="description">Wear Wayfarer Armor in the Desert</div>
+                                            <div class="description">Build a Home for Your New Pet With Bedding, Food, and Water</div>
                                         </div>
                                     </div>
                                     <div class="achievement">
                                         <div>
-                                            <div class="description ellipsis">+13 others...</div>
+                                            <div class="description ellipsis">+17 others...</div>
                                         </div>
                                     </div>
                                 </div>
